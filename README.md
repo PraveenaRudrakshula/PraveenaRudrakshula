@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="[https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgiphy.com%2Fexplore%2Fweb-develop&psig=AOvVaw32Jd2VFLbwvbw_j5k3JPQc&ust=1762580143434000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNCY0_Go35ADFQAAAAAdAAAAABAE)" alt="coding gif" width="360" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGY2dmIyOTZlNG5lcGo2ajl4a3dodnQxZjhzcXI1ZGNzdm9nNDl3dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L8K62iTDkzGX6/giphy.gif" alt="coding gif" width="360" />
 </p>
 
 ---
@@ -24,7 +24,7 @@
 - 🎓 Bachelor of Technology in **Computer Science & Design** — passion for design + code (CGPA: 9.25)  
 - 📍 Bhimavaram, Andhra Pradesh, India  
 - 💼 Currently: **Designing & developing user-focused web apps** — branding & digital signage with Bhimavaram Digitals  
-- 📧 praveenarudrakshula@gmail.com · ☎️ +91 9491663377  
+- 📧 praveenarudrakshula@gmail.com ·   
 - 🔗 [LinkedIn](https://www.linkedin.com/in/praveena-rudrakshula-5aa4aa2a0) · [Portfolio / Bhimavaram Digitals](https://www.bhimavaramdigitals.com/) · [Resume (PDF)](https://example.com/your-resume.pdf)
 
 ---
