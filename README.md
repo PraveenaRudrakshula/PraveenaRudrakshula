@@ -58,13 +58,21 @@
 
 ## 📈 Dynamic GitHub widgets
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=PraveenaRudrakshula&show_icons=true&count_private=true&theme=default&hide_rank=true" alt="GitHub Stats" />
-  &nbsp;
-  <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=PraveenaRudrakshula&theme=dark&hide_border=true" alt="Streak" />
+  <img style="border: 4px solid #0504AA; border-radius: 10px; box-shadow: 0 0 15px #2337C6;"
+       src="https://github-readme-stats.vercel.app/api?username=praveenarudrakshula&show_icons=true&theme=radical&title_color=#0504AA&text_color=#2337C6&icon_color=#4169E1&bg_color=#4CC9F0" alt="GitHub Stats">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=PraveenaRudrakshula&theme=react-dark&area=true&hide_border=true" alt="contribution graph" />
+  <img style="border: 4px solid #031273; border-radius: 10px; box-shadow: 0 0 15px #4CC9F0;"
+       src="https://github-readme-streak-stats.herokuapp.com/?user=praveenarudrakshula&theme=radical&title_color=#0504AA&text_color=#2337C6&icon_color=#4169E1&bg_color=#4CC9F0" alt="Streak Stats">
+</p>
+
+
+
+<p align="center">
+  <img style="border: 4px solid #2337C6; border-radius: 10px; box-shadow: 0 0 15px #2337C6;" 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveenarudrakshula&layout=compact&theme=radical" 
+  alt="Top Languages">
 </p>
 
 ---
